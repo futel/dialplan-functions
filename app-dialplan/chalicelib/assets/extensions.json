@@ -132,8 +132,8 @@
     },
     "matteson-library": {
         "outgoing": "outgoing_safe",
-        "caller_id": "+15034681337",
-        "enable_emergency": false
+        "caller_id": "+17083812785",
+        "enable_emergency": true
     },
     "microcosm": {
         "outgoing": "outgoing_portland",
@@ -159,11 +159,6 @@
     "princeton": {
         "outgoing": "outgoing_portland",
         "caller_id": "+15034127092",
-        "enable_emergency": false
-    },
-    "r2d2": {
-        "outgoing": "outgoing_safe",
-        "caller_id": "+15034681337",
         "enable_emergency": false
     },
     "ry4an-test": {
