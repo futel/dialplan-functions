@@ -73,8 +73,7 @@ This needs to be done after a certificate is created or renewed. This gives the 
 - visit AWS certificate manager web console
   - https://console.aws.amazon.com/acm/
 - change region to us-east-1
-- list certificates, visit certificate with domain name phu73l.net
- - (on the certificate page, it also shows domains phu73l.net, dialplans.phu73l.net, *.dialplans.phu73l.net, ops.phu73l.net, *.ops.phu73l.net)
+- list certificates, visit certificate with name "phu73l.net"
  - reimport 
    - certificate body /etc/letsencrypt/live/phu73l.net/cert.pem
    - certificate private key /etc/letsencrypt/live/phu73l.net/privkey.pem
@@ -106,14 +105,15 @@ See if the certificate has been renewed. Look for the phu73l.net certificate.
 
 - sudo certbot certificates
 
-Renew the certificate if necessary. If it doesn't need renewal because it expires in over 30 days, the output of certbot renew will indicate that, but the other actions must still be taken.
+Verify the certificate named "phu73l.net" has an expiry date in the future.
+
+Renew the certificate if necessary.
 
 - sudo certbot renew --cert-name phu73l.net --dns-digitalocean --dns-digitalocean-credentials conf/certbot-creds.ini
 
 Set up and reimport the certificate with AWS.
 
-- sudo cat /etc/letsencrypt/live/phu73l.net/cert.pem /etc/letsencrypt/live/phu73l.net/chain.pem /etc/letsencrypt/live/phu73l.net/fullchain.pem >/tmp/all.pem
-- Reimport the certificate as in Import or reimport and deploy certificate
+- Reimport the certificate as in "Import or reimport and deploy certificate".
 
 ---
 
@@ -131,7 +131,7 @@ This does not normally have to be done.
 - sudo certbot certificates
 - visit AWS ACM web console
   - https://console.aws.amazon.com/acm/
-- change region to us-east-1
+  - change region to us-east-1
 
 # Test
 
@@ -142,9 +142,8 @@ Verify with "sudo certbot certificates", see valid certificate for "phu73l.net *
 View console
 - visit AWS certificate manager web console
   - https://console.aws.amazon.com/acm/
-- change region to us-east-1
+  - change region to us-east-1
 - list certificates with domain name phu73l.net
-
 
 # Notes
 
