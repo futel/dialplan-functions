@@ -140,6 +140,11 @@
         "caller_id": "+15032945966",
         "enable_emergency": true
     },
+    "milwaukee-berkeley": {
+        "outgoing": "outgoing_safe",
+        "caller_id": "+15034681337",
+        "enable_emergency": false
+    },
     "monitor-one": {
         "outgoing": "directories_detroit",
         "caller_id": "+15034681337",
