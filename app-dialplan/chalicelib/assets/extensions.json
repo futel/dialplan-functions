@@ -55,7 +55,7 @@
         "enable_emergency": true
     },
     "demo-one": {
-        "outgoing": "outgoing_motherfoucaults",
+        "outgoing": "outgoing_dialtone",
         "caller_id": "+19717542538",
         "enable_emergency": false
     },
